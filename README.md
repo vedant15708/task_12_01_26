@@ -1,16 +1,25 @@
-# task_12_01_26
+# task_12_01_26 – Dart Null Safety
 
-A new Flutter project.
+This project demonstrates the **null safety features of the Dart programming language** using a simple console-based example.
 
-## Getting Started
+## Objective
+The goal of this task is to understand how Dart prevents null-related runtime errors by using:
+- Nullable and non-nullable variables
+- Null-aware operators (`??`)
+- Null assertion operator (`!`)
 
-This project is a starting point for a Flutter application.
+## Description
+A `Person` class is implemented with a non-nullable `name` and nullable `age` and `email` properties.  
+Null-aware operators are used to safely display values, while the null assertion operator is demonstrated to show both valid usage and potential runtime risk.
 
-A few resources to get you started if this is your first Flutter project:
+## Key Learning
+- How Dart handles null values at compile time
+- When to safely use nullable types
+- Why improper use of `!` can cause runtime exceptions
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## Technology
+- Dart
+- Flutter SDK
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Author
+**Vedant Pansuriya**
